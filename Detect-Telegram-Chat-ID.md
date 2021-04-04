@@ -1,6 +1,6 @@
-## To get the channel id
+## To get the chat id
 
-1. Create your bot with botfather
+1. Create your bot with botfather (https://core.telegram.org/bots#creating-a-new-bot)
 2. Make you bot an admin of your channel
 
 ## New improved next steps
